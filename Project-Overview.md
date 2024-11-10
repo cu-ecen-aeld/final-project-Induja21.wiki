@@ -4,6 +4,13 @@ This project idea was formed with an interest to learn about MQTT, yocto and wri
 
 ![image](https://github.com/user-attachments/assets/7c125b0d-6df6-43b4-bafa-1cfc7d034abc)
 
+## Goals
+* Build yocto image for raspberrypi hadware
+* Integrate required tools for MQTT as part of yocto recipe
+* Implement MQTT server and client application ,create recipes and integrate as part of yocto
+* Implement an application to read sensor data via I2C in client and integrate with yocto
+* Implement a script to get the sensor data from MQTT server and display on UART console
+
 # Target Build System
 
 For this project we are planning to use Yocto
