@@ -1,64 +1,71 @@
-# Overview
+# Climate Change Monitoring System
 
-This project idea was formed with an interest to learn about MQTT, yocto and writing drivers for sensors. This is a climate condition monitoring system. There will be two raspberrypi3 boards one which acts as server and another as client. The client node reads the sensor data from TMP102 sensor, forms packet and publishes the sensor data to server via MQTT. The server receives the sensor data and displays the contents on console.
+## Overview
+The **Climate Change Monitoring System** is a project designed to monitor environmental data by utilizing two Raspberry Pi 3B devices. The primary goal of the project is to read data from a BMP280 sensor, which provides temperature and pressure readings, and transmit this data to another Raspberry Pi over MQTT. The second Raspberry Pi receives the data and displays it on UART. This system is built using the Yocto Project, which enables a customized, lightweight build for the Raspberry Pi hardware.
 
-![image](https://github.com/user-attachments/assets/7c125b0d-6df6-43b4-bafa-1cfc7d034abc)
+### Project Goals:
+- Efficiently monitor environmental conditions (temperature and pressure).
+- Communicate sensor data between devices over MQTT.
+- Utilise own buildin I2C Driver for communicationg with the sensor on Raspberry Pi 3B.
+- Read sensor data on first Raspberry Pi 3B.
+- Application for MQTT server and client to establish the communication in Python or Rust.
+- Display real-time sensor data on UART on the second Raspberry Pi 3B.
+- Use Yocto to create a customized build for the Raspberry Pi 3B platform.
 
-## Goals
-* Build yocto image for raspberrypi hadware
-* Integrate required tools for MQTT as part of yocto recipe
-* Implement MQTT server and client application ,create recipes and integrate as part of yocto
-* Implement an application to read sensor data via I2C in client and integrate with yocto
-* Implement a script to get the sensor data from MQTT server and display on UART console
+### Block Diagram
 
-# Target Build System
+![image](https://github.com/user-attachments/assets/ba2694b0-717f-4a49-bfb4-f22b2fa68edc)
 
-For this project we are planning to use Yocto
 
-# Hardware Platform
-This project will be implemented with two Raspberry Pi 3. There is a meta-raspberrypi layer available in yocto specific for raspberrypi models. We are planning to use kirkstone branch with core-image-minimal.
-Below are the components already borrowed from the estore
-1) Raspberrypi3 -2
-2) TMP102 /BMP180 sensor
+## Target Build System
+- **Yocto** is the chosen build system to customize and streamline the build for Raspberry Pi 3B.
 
-# Open Source Projects Used
-meta-networking layer shall be used for MQTT moquitto package.
-meta-openembedded layer shall be used for python package
-meta-rust layer may be used for compiling the rust application based on the progress of the project.
+## Hardware Platform
+- **Hardware Platform**: Raspberry Pi 3B
+- **Support**: The project will be supported using Yocto, which provides the support of MQTT, UART and I2C configurations for the Raspberry Pi 3B.
+- **Documentation**: [Yocto Raspberry Pi Support Documentation](https://www.yoctoproject.org/docs/current/yocto-project-qs/yocto-project-qs.html)
+- **Hardware Requirements**: Two Raspberry Pi 3B boards.
 
-# Previously Discussed Content
-This project will include
-* Creation of char driver.
-* Concepts of Sleep and timers.
-* Creating standalone linux distribution with Yocto that links to git repos
-* Including in the Yocto build scripts to apply patches for bblayer.conf and local.conf file before bitbake execution.
+## Open Source Projects Used
+- The project will use the **Mosquitto MQTT broker** for enabling MQTT communication between the Raspberry Pi 3B. (meta-networking layer)
+- **BMP280 Sensor Drivers** will be used for reading sensor data. 
+- Python or Rust for building Application. (meta-open-embedded)
 
-# New Content
-* Installing and using MQTT for establishing a server client communication
-* Write Python/RUST to establish a server client communication in user space
-* Write C/RUST to read the data from the sensor
-* Configure and use UART to display the contents received in MQTT client
-* Configure and use I2C to read the sensor data
+## Previously Discussed Content
+- **Yocto**: Covered in yocto bringup assignment 6.
+- Concepts of Sleep and timers.
+- Creating standalone linux distribution with Yocto that links to git repositories.
+- Including the Yocto build scripts to apply patches for bblayer.conf and local.conf file before bitbake execution.
 
-# Shared Material
-For this project there are no shared materials from previous course that is used.
-For enabling I2C contents from https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c maybe used as reference
+## New Content
+- **Yocto Build System for Raspberry Pi 3B**: This project will explore Yocto’s capabilities for creating a custom Linux distribution for the Raspberry Pi 3B.
+- **BMP280 Sensor Integration**: Working with sensors in Yocto.
+- **MQTT**: Installing and using MQTT for establishing a server client communication
+- **Python/RUST**:Write Python/RUST to establish a server client communication in user space
+- **Application**:Write C/RUST to read the data from the sensor
+- **UART**: Configure and use UART to display the contents received in MQTT client
+- **I2C**:Configure and use I2C to read the sensor data
 
-# Source Code Organization
+## Shared Material
+- This project uses yocto build setup covered in this AESD course.
+- Running yocto on Raspberry Pi 3B: https://docs.yoctoproject.org/
+- Enabling UART on Raspberry Pi 3B: https://forums.raspberrypi.com/viewtopic.php?t=234771
+- Datasheet of BMP280: https://cdn-shop.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf
+- For enabling I2C contents from: https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c maybe used as reference
 
-Yocto will be hosted at:
+## Source Code Organization
+- The **Yocto build environment** will be hosted at [Yocto-Climate-Change-Monitoring-Repo](cu-ecen-aeld/final-project-Induja21).
+- The **MQTT communication and sensor data processing code** will be hosted in a separate repository at [Climate-Monitoring-App](https://github.com/cu-ecen-aeld/final-project-shpr8875).
 
-Temperature sensor driver, MQTT host and client script: 
-
-# Group Overview
-
-## Team project members
-| Team Member   | Responsibility                                                                                  |
+## Group Overview
+This project is being completed with a group of two members:
+| Team Member       | Responsibility                                                                                  |
 |-------------------|-------------------------------------------------------------------------------------------------|
-| Induja Narayanan  | - Add required layers to the Yocto<br>- MQTT server and client communication establishment & script creation<br>- Feasibility of adding RUST |
-| Shewtha Prasad    | - Initial board bring up with meta-raspberrypi<br>- Creation of script to read the sensor data via I2C<br>|
+| Induja Narayanan  | - Add required layers to the Yocto<br> Configuring I2C in Yocto<br> - MQTT server and client communication establishment & script creation<br>- Feasibility of adding RUST |
+| Shewtha Prasad    | - Initial board bring up by loading yocto on Raspberry Pi 3B <br>- Creation of application script to read the sensor data via I2C<br>- Enabling UART in Yocto<br>- Integration and test|
 
+- Shweta Prasad (shweta.prasad@colorado.edu)
+- Induja Narayanan (induja.narayanan@colorado.edu)
 
-# Schedule Page
-
-
+## Schedule Page
+- A shared schedule and milestones for the project can be found at [[Project Schedule](https://github.com/users/Induja21/projects/1/views/1)].
