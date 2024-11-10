@@ -44,9 +44,11 @@ Temperature sensor driver, MQTT host and client script:
 # Group Overview
 
 ## Team project members
-| Column 1 Header | Responsibility |
-| Induja Narayanan | - Add required layers to the yocto <br> - MQTT server and client communication establishment & script creation<br> - Feasibility of adding RUST <br> |
-| Shewtha Prasad | - Initial board bring up with meta-raspberrypi <br> - Creation of script to read the sensor data via I2C<br> - Displaying the contents received in MQTT via UART <br> |
+| Team Member   | Responsibility                                                                                  |
+|-------------------|-------------------------------------------------------------------------------------------------|
+| Induja Narayanan  | - Add required layers to the Yocto<br>- MQTT server and client communication establishment & script creation<br>- Feasibility of adding RUST |
+| Shewtha Prasad    | - Initial board bring up with meta-raspberrypi<br>- Creation of script to read the sensor data via I2C<br>- Displaying the contents received in MQTT via UART |
+
 
 # Schedule Page
 
