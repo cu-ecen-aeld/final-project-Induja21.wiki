@@ -2,6 +2,8 @@
 
 This project idea was formed with an interest to learn about MQTT, yocto and writing drivers for sensors. This is a climate condition monitoring system. There will be two raspberrypi3 boards one which acts as server and another as client. The client node reads the sensor data from TMP102 sensor, forms packet and publishes the sensor data to server via MQTT. The server receives the sensor data and displays the contents on console.
 
+![image](https://github.com/user-attachments/assets/7c125b0d-6df6-43b4-bafa-1cfc7d034abc)
+
 # Target Build System
 
 For this project we are planning to use Yocto
