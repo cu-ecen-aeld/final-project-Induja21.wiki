@@ -61,7 +61,7 @@ The **Climate Change Monitoring System** is a project designed to monitor enviro
 This project is being completed with a group of two members:
 | Team Member       | Responsibility                                                                                  |
 |-------------------|-------------------------------------------------------------------------------------------------|
-| Induja Narayanan  | - Add required layers to the Yocto<br> Configuring I2C in Yocto<br> - MQTT server and client communication establishment & script creation<br>- Feasibility of adding RUST |
+| Induja Narayanan  | - Add required layers to the Yocto<br> - Configuring I2C in Yocto<br> - MQTT server and client communication establishment & script creation<br>- Feasibility of adding RUST |
 | Shewtha Prasad    | - Initial board bring up by loading yocto on Raspberry Pi 3B <br>- Creation of application script to read the sensor data via I2C<br>- Enabling UART in Yocto<br>- Integration and test|
 
 - Shweta Prasad (shweta.prasad@colorado.edu)
