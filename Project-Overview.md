@@ -1,7 +1,7 @@
 # Climate Change Monitoring System
 
 ## Overview
-The **Climate Change Monitoring System** is a project designed to monitor environmental data by utilizing two Raspberry Pi 3B devices. The primary goal of the project is to read data from a BMP280 sensor, which provides temperature and pressure readings, and transmit this data to another Raspberry Pi over MQTT. The second Raspberry Pi receives the data and displays it on UART. This system is built using the Yocto Project, which enables a customized, lightweight build for the Raspberry Pi hardware.
+The **Climate Change Monitoring System** is a project designed to monitor environmental data by utilizing two Raspberry Pi 3B devices. The primary goal of the project is to read data from a BMP180 sensor, which provides temperature and pressure readings, and transmit this data to another Raspberry Pi over MQTT. The second Raspberry Pi receives the data and displays it on UART. This system is built using the Yocto Project, which enables a customized, lightweight build for the Raspberry Pi hardware.
 
 ### Project Goals:
 - Efficiently monitor environmental conditions (temperature and pressure).
@@ -28,7 +28,7 @@ The **Climate Change Monitoring System** is a project designed to monitor enviro
 
 ## Open Source Projects Used
 - The project will use the **Mosquitto MQTT broker** for enabling MQTT communication between the Raspberry Pi 3B. (meta-networking layer)
-- **BMP280 Sensor Drivers** will be used for reading sensor data. 
+- **BMP180 Sensor Drivers** will be used for reading sensor data. 
 - Python or Rust for building Application. (meta-open-embedded)
 
 ## Previously Discussed Content
@@ -50,7 +50,7 @@ The **Climate Change Monitoring System** is a project designed to monitor enviro
 - This project uses yocto build setup covered in this AESD course.
 - Running yocto on Raspberry Pi 3B: https://docs.yoctoproject.org/
 - Enabling UART on Raspberry Pi 3B: https://forums.raspberrypi.com/viewtopic.php?t=234771
-- Datasheet of BMP280: https://cdn-shop.adafruit.com/datasheets/BST-BMP280-DS001-11.pdf
+- Datasheet of BMP180: https://www.adafruit.com/product/1603
 - For enabling I2C contents from: https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c maybe used as reference
 
 ## Source Code Organization
