@@ -54,7 +54,7 @@ The **Climate Change Monitoring System** is a project designed to monitor enviro
 - For enabling I2C contents from: https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints#i2c maybe used as reference
 
 ## Source Code Organization
-- The **Yocto build environment** will be hosted at [Yocto-Climate-Change-Monitoring-Repo](cu-ecen-aeld/final-project-Induja21).
+- The **Yocto build environment** will be hosted at [Yocto-Climate-Change-Monitoring-Repo](https://github.com/cu-ecen-aeld/final-project-Induja21).
 - The **MQTT communication and sensor data processing code** will be hosted in a separate repository at [Climate-Monitoring-App](https://github.com/cu-ecen-aeld/final-project-shpr8875).
 
 ## Group Overview
