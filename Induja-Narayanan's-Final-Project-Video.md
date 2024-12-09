@@ -22,7 +22,7 @@ The **Climate Change Monitoring System** is a project designed to monitor enviro
 - Feasibility analysis done on including RUST applications in yocto. Only "Hello World" program was successful. Few simple applications  were written in RUST and corresponding recipes were done for the analysis.
 
 ## Video Outline
-- The demo video link can be found here.
+- The demo video link can be found here. [link](https://o365coloradoedu-my.sharepoint.com/:v:/g/personal/inna2223_colorado_edu/EYVpHENtsRlCrAHk6R3APYYBpPcOWQ4ps371FNcnyWAXQQ)
 - A walkthrough on code and other changes added.
 - I2C communication and SSH working demo.
 - MQTT working between publisher and subscriber.
