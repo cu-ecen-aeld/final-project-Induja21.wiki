@@ -14,7 +14,7 @@ The **Climate Change Monitoring System** is a project designed to monitor enviro
 
 ### Block Diagram
 
-![image](https://github.com/user-attachments/assets/ba2694b0-717f-4a49-bfb4-f22b2fa68edc)
+![LCD_ADDED](https://github.com/user-attachments/assets/95d1651a-2cfb-4ca6-a81d-91913298a4ee)
 
 
 ## Target Build System
