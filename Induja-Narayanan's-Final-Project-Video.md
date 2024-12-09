@@ -4,13 +4,11 @@
 The **Climate Change Monitoring System** is a project designed to monitor environmental data by utilizing two Raspberry Pi 3B devices. The primary goal of the project is to read data from a BMP180 sensor, which provides temperature and pressure readings, and transmit this data to another Raspberry Pi over MQTT. The second Raspberry Pi receives the data and displays it on UART. This system is built using the Yocto Project, which enables a customized, lightweight build for the Raspberry Pi hardware.
 
 ### Project Goals:
-- Efficiently monitor environmental conditions (temperature and pressure).
+- Setup yocto project
 - Communicate sensor data between devices over MQTT.
-- Utilise own buildin I2C Driver for communicationg with the sensor on Raspberry Pi 3B.
-- Read sensor data on first Raspberry Pi 3B.
 - Application for MQTT server and client to establish the communication in Python or Rust.
-- Display real-time sensor data on UART on the second Raspberry Pi 3B.
 - Use Yocto to create a customized build for the Raspberry Pi 3B platform.
+- Analysis on RUST integration with yocto
 
 ## Contribution
 - Yocto setup on rasbperrypi by adding required meta-layers.
